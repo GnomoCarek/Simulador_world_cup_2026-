@@ -1,0 +1,61 @@
+[
+  {"id": "mex", "name": "México", "flagUrl": "https://flagcdn.com/w320/mx.png", "group": "A", "isFavorite": false},
+  {"id": "rsa", "name": "África do Sul", "flagUrl": "https://flagcdn.com/w320/za.png", "group": "A", "isFavorite": false},
+  {"id": "kor", "name": "Coreia do Sul", "flagUrl": "https://flagcdn.com/w320/kr.png", "group": "A", "isFavorite": false},
+  {"id": "cze", "name": "Rep. Tcheca", "flagUrl": "https://flagcdn.com/w320/cz.png", "group": "A", "isFavorite": false},
+
+  {"id": "can", "name": "Canadá", "flagUrl": "https://flagcdn.com/w320/ca.png", "group": "B", "isFavorite": false},
+  {"id": "bih", "name": "Bósnia", "flagUrl": "https://flagcdn.com/w320/ba.png", "group": "B", "isFavorite": false},
+  {"id": "qat", "name": "Catar", "flagUrl": "https://flagcdn.com/w320/qa.png", "group": "B", "isFavorite": false},
+  {"id": "sui", "name": "Suíça", "flagUrl": "https://flagcdn.com/w320/ch.png", "group": "B", "isFavorite": false},
+
+  {"id": "bra", "name": "Brasil", "flagUrl": "https://flagcdn.com/w320/br.png", "group": "C", "isFavorite": true},
+  {"id": "mar", "name": "Marrocos", "flagUrl": "https://flagcdn.com/w320/ma.png", "group": "C", "isFavorite": false},
+  {"id": "hai", "name": "Haiti", "flagUrl": "https://flagcdn.com/w320/ht.png", "group": "C", "isFavorite": false},
+  {"id": "sco", "name": "Escócia", "flagUrl": "https://flagcdn.com/w320/gb-sct.png", "group": "C", "isFavorite": false},
+
+  {"id": "usa", "name": "Estados Unidos", "flagUrl": "https://flagcdn.com/w320/us.png", "group": "D", "isFavorite": false},
+  {"id": "par", "name": "Paraguai", "flagUrl": "https://flagcdn.com/w320/py.png", "group": "D", "isFavorite": false},
+  {"id": "aus", "name": "Austrália", "flagUrl": "https://flagcdn.com/w320/au.png", "group": "D", "isFavorite": false},
+  {"id": "tur", "name": "Turquia", "flagUrl": "https://flagcdn.com/w320/tr.png", "group": "D", "isFavorite": false},
+
+  {"id": "ger", "name": "Alemanha", "flagUrl": "https://flagcdn.com/w320/de.png", "group": "E", "isFavorite": false},
+  {"id": "cur", "name": "Curaçao", "flagUrl": "https://flagcdn.com/w320/cw.png", "group": "E", "isFavorite": false},
+  {"id": "civ", "name": "Costa do Marfim", "flagUrl": "https://flagcdn.com/w320/ci.png", "group": "E", "isFavorite": false},
+  {"id": "ecu", "name": "Equador", "flagUrl": "https://flagcdn.com/w320/ec.png", "group": "E", "isFavorite": false},
+
+  {"id": "ned", "name": "Holanda", "flagUrl": "https://flagcdn.com/w320/nl.png", "group": "F", "isFavorite": false},
+  {"id": "jpn", "name": "Japão", "flagUrl": "https://flagcdn.com/w320/jp.png", "group": "F", "isFavorite": false},
+  {"id": "swe", "name": "Suécia", "flagUrl": "https://flagcdn.com/w320/se.png", "group": "F", "isFavorite": false},
+  {"id": "tun", "name": "Tunísia", "flagUrl": "https://flagcdn.com/w320/tn.png", "group": "F", "isFavorite": false},
+
+  {"id": "bel", "name": "Bélgica", "flagUrl": "https://flagcdn.com/w320/be.png", "group": "G", "isFavorite": false},
+  {"id": "egy", "name": "Egito", "flagUrl": "https://flagcdn.com/w320/eg.png", "group": "G", "isFavorite": false},
+  {"id": "irn", "name": "Irã", "flagUrl": "https://flagcdn.com/w320/ir.png", "group": "G", "isFavorite": false},
+  {"id": "nzl", "name": "Nova Zelândia", "flagUrl": "https://flagcdn.com/w320/nz.png", "group": "G", "isFavorite": false},
+
+  {"id": "spa", "name": "Espanha", "flagUrl": "https://flagcdn.com/w320/es.png", "group": "H", "isFavorite": false},
+  {"id": "cpv", "name": "Cabo Verde", "flagUrl": "https://flagcdn.com/w320/cv.png", "group": "H", "isFavorite": false},
+  {"id": "ksa", "name": "Arábia Saudita", "flagUrl": "https://flagcdn.com/w320/sa.png", "group": "H", "isFavorite": false},
+  {"id": "uru", "name": "Uruguai", "flagUrl": "https://flagcdn.com/w320/uy.png", "group": "H", "isFavorite": false},
+
+  {"id": "fra", "name": "França", "flagUrl": "https://flagcdn.com/w320/fr.png", "group": "I", "isFavorite": false},
+  {"id": "sen", "name": "Senegal", "flagUrl": "https://flagcdn.com/w320/sn.png", "group": "I", "isFavorite": false},
+  {"id": "irq", "name": "Iraque", "flagUrl": "https://flagcdn.com/w320/iq.png", "group": "I", "isFavorite": false},
+  {"id": "nor", "name": "Noruega", "flagUrl": "https://flagcdn.com/w320/no.png", "group": "I", "isFavorite": false},
+
+  {"id": "arg", "name": "Argentina", "flagUrl": "https://flagcdn.com/w320/ar.png", "group": "J", "isFavorite": false},
+  {"id": "alg", "name": "Argélia", "flagUrl": "https://flagcdn.com/w320/dz.png", "group": "J", "isFavorite": false},
+  {"id": "aut", "name": "Áustria", "flagUrl": "https://flagcdn.com/w320/at.png", "group": "J", "isFavorite": false},
+  {"id": "jor", "name": "Jordânia", "flagUrl": "https://flagcdn.com/w320/jo.png", "group": "J", "isFavorite": false},
+
+  {"id": "por", "name": "Portugal", "flagUrl": "https://flagcdn.com/w320/pt.png", "group": "K", "isFavorite": false},
+  {"id": "cod", "name": "RD Congo", "flagUrl": "https://flagcdn.com/w320/cd.png", "group": "K", "isFavorite": false},
+  {"id": "uzb", "name": "Uzbequistão", "flagUrl": "https://flagcdn.com/w320/uz.png", "group": "K", "isFavorite": false},
+  {"id": "col", "name": "Colômbia", "flagUrl": "https://flagcdn.com/w320/co.png", "group": "K", "isFavorite": false},
+
+  {"id": "eng", "name": "Inglaterra", "flagUrl": "https://flagcdn.com/w320/gb-eng.png", "group": "L", "isFavorite": false},
+  {"id": "cro", "name": "Croácia", "flagUrl": "https://flagcdn.com/w320/hr.png", "group": "L", "isFavorite": false},
+  {"id": "gha", "name": "Gana", "flagUrl": "https://flagcdn.com/w320/gh.png", "group": "L", "isFavorite": false},
+  {"id": "pan", "name": "Panamá", "flagUrl": "https://flagcdn.com/w320/pa.png", "group": "L", "isFavorite": false}
+]
