@@ -4,12 +4,7 @@ Um simulador da Copa do Mundo de 2026 desenvolvido em Flutter.
 
 Este projeto permite acompanhar e simular os jogos da Copa do Mundo de 2026, com informações sobre seleções, partidas e resultados.
 
-## 🔗 Repositório GitHub
-
-Você pode encontrar o código-fonte deste projeto em:
-[https://github.com/GnomoCarek/Simulador_world_cup_2026.git](https://github.com/GnomoCarek/Simulador_world_cup_2026.git)
-
-## 🚀 Começando
+## Começando
 
 Este projeto é um ponto de partida para uma aplicação Flutter.
 
